@@ -1,0 +1,5 @@
+{
+  "name": "Winter Workout Planner",
+  "description": "An application that generates a 7-8 week winter break workout plan for sports teams using the Gemini API. It provides a structured, week-by-week schedule with daily exercises.",
+  "requestFramePermissions": []
+}
